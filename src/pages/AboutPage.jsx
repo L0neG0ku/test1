@@ -14,7 +14,7 @@ const TEAM = [
     name: "Ketan Pandey",
     role: "Co-founder & CEO",
     img: ketan,
-    body: "Leads vision and product. Built the Kribble ecosystem: the parent app, centre portal and child-safety tech.",
+    body: "Leads vision, product and child-safety tech. Built a school bus tracking app.",
   },
   {
     name: "Piyush Chawla",
