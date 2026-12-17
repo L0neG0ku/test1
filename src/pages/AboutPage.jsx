@@ -7,25 +7,26 @@ import ishan from "../assets/ishan.webp";
 import ketan from "../assets/ketan.jpg";
 import anand from "../assets/anand.jpg";
 
-/* Roles and backgrounds from the October 2026 pitch deck. */
+/* Backgrounds from the October 2026 pitch deck; roles as of December 2026
+   (Ketan CEO, Piyush COO). */
 const TEAM = [
   {
-    name: "Piyush Chawla",
+    name: "Ketan Pandey",
     role: "Co-founder & CEO",
+    img: ketan,
+    body: "Leads vision, product and child-safety tech. Built a school bus tracking app.",
+  },
+  {
+    name: "Piyush Chawla",
+    role: "Co-founder & COO",
     img: piyush,
-    body: "Leads vision, centre partnerships and operations. Grew a family hospitality business tenfold.",
+    body: "Leads operations and centre partnerships. Grew a family hospitality business tenfold.",
   },
   {
     name: "Ishan Mahendra",
     role: "Co-founder & CGO",
     img: ishan,
     body: "Leads how parents find Kribble. Scaled growth at Pocket FM, OfBusiness and Reckitt.",
-  },
-  {
-    name: "Ketan Pandey",
-    role: "Co-founder & CTO",
-    img: ketan,
-    body: "Leads product, engineering and child-safety tech. Built a school bus tracking app.",
   },
   {
     name: "Anand Singh",

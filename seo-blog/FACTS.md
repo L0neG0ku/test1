@@ -22,8 +22,8 @@ Sources: the live homepage copy at https://www.kribblecare.com/ (shared by the t
 
 ## Founders
 
-- Piyush Chawla, Co-founder and CEO: leads vision, operations and centre partnerships.
-- Ketan Pandey, Co-founder and CTO: leads technology and product.
+- Ketan Pandey, Co-founder and CEO: leads vision, product and technology. (CEO since December 2026; previously CTO.)
+- Piyush Chawla, Co-founder and COO: leads operations and centre partnerships. (COO since December 2026; previously CEO.)
 - Ishan Mahendra, Co-founder and CGO: leads parent acquisition, channels and go to market.
 - Anand Singh, Co-founder and CMO: leads brand, content and parent community.
 

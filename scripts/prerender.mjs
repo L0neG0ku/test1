@@ -56,9 +56,9 @@ function homeStructuredData() {
         email: "team@kribblecare.com",
         areaServed: { "@type": "City", name: "Gurugram" },
         founder: [
-          { "@type": "Person", name: "Piyush Chawla", jobTitle: "Co-founder and CEO" },
+          { "@type": "Person", name: "Ketan Pandey", jobTitle: "Co-founder and CEO" },
+          { "@type": "Person", name: "Piyush Chawla", jobTitle: "Co-founder and COO" },
           { "@type": "Person", name: "Ishan Mahendra", jobTitle: "Co-founder and CGO" },
-          { "@type": "Person", name: "Ketan Pandey", jobTitle: "Co-founder and CTO" },
           { "@type": "Person", name: "Anand Singh", jobTitle: "Co-founder and CMO" },
         ],
         // Same profiles as the footer (src/components/Footer.jsx).
