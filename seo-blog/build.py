@@ -396,7 +396,18 @@ def build(include_all=False):
         return (f'<li class="card"><a href="{BLOG}{p["slug"]}/"><span class="cat">{esc(p["category"])}</span>'
                 f'<h3>{esc(p["title"])}</h3><p>{esc(p["description"])}</p></a></li>')
 
-    def listing(title, desc, url, intro_h, intro_p, items, crumbs_extra=""):
+    def feature(p):
+        """Large card shown above the grid on the blog home (front matter: featured: true)."""
+        og_rel = f"og/{p['slug']}.png" if (STATIC / "og" / f"{p['slug']}.png").exists() else "og/default.png"
+        mins = max(1, round(p.get("words", 0) / 230))
+        return (f'<a class="feature" href="{BLOG}{p["slug"]}/">'
+                f'<img src="{BLOG}{og_rel}" alt="" width="1200" height="630">'
+                f'<div class="feature-body"><p class="feature-tag">Latest · {esc(p["category"])}</p>'
+                f'<h2>{esc(p["title"])}</h2><p>{esc(p["description"])}</p>'
+                f'<p class="meta"><time datetime="{p["date"]}">{fmt_date(p["date"])}</time> · {mins} min read</p>'
+                f'<span class="btn">Read the article</span></div></a>')
+
+    def listing(title, desc, url, intro_h, intro_p, items, crumbs_extra="", featured=None):
         ld = jsonld({"@context": "https://schema.org", "@graph": [
             {"@type": "CollectionPage", "name": title, "description": desc, "url": url,
              "isPartOf": {"@type": "WebSite", "name": CFG["product_name"], "url": SITE + "/"}},
@@ -408,15 +419,18 @@ def build(include_all=False):
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="{BLOG}">Blog</a>{crumbs_extra}</nav>
 <header class="index-head"><h1>{esc(intro_h)}</h1><p class="lede">{esc(intro_p)}</p>
 <div class="chips">{chips}</div></header>
-<ul class="cards">{''.join(card(p) for p in items)}</ul>
+{feature(featured) if featured else ""}
+<ul class="cards">{''.join(card(p) for p in items if p is not featured)}</ul>
 {cta_box()}
 </main>
 """ + foot()
         return h
 
+    # The newest live post marked "featured: true" gets the big card on the blog home.
+    featured = next((p for p in live if p.get("featured", "").lower() == "true"), None)
     (bdir / "index.html").write_text(listing(
         CFG["blog_title"], CFG["blog_description"], SITE + BLOG,
-        CFG["blog_h1"], CFG["blog_intro"], live), encoding="utf-8")
+        CFG["blog_h1"], CFG["blog_intro"], live, featured=featured), encoding="utf-8")
     for c in cat_names:
         cs = slugify(c)
         d = bdir / "category" / cs

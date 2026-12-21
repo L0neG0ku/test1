@@ -7,7 +7,8 @@ category: Working parents
 keyword: daycare for working parents
 tags: working parent guilt, daycare, creche, mom guilt, dad guilt, quality childcare, India
 related: childcare-after-maternity-leave, dads-and-daycare, settling-in-at-daycare
-day: 60
+day: 68
+featured: true
 ---
 Working parent guilt is real. So is the research showing that good childcare can help children thrive. Here is what the evidence and parents who have been there, actually say.
 
