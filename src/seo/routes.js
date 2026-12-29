@@ -25,7 +25,7 @@ export const ROUTES = {
   "/about": {
     title: "About Kribble: The Team Behind the App",
     description:
-      "Why we're building Kribble, the childcare app for Gurugram parents, and the four co-founders behind it. Daycare, preschool and activities in one app.",
+      "Why we're building Kribble, the childcare app for Gurugram parents, and the co-founders behind it. Daycare, preschool and activities in one app.",
   },
   "/contact": {
     title: "Contact Kribble",

@@ -8,7 +8,7 @@ keyword: kribble
 tags: Kribble, childcare app, verified daycare, Gurgaon, preschool
 related: what-verified-daycare-means, how-to-choose-a-daycare, daycare-in-gurgaon-guide
 day: 0
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 Kribble is a childcare discovery and booking app for parents in India, starting in Gurgaon. Our team visits and checks every daycare, preschool and playschool before it appears in the app. Once it launches, you'll be able to compare centres and book anything from a single day to a full year. You'll also pay fees and get teacher updates in one place.
@@ -85,7 +85,6 @@ We would rather be clear about our limits now than disappoint you later.
 Kribble is built by Little Orbit Technology Private Limited. The founders are:
 
 - **Ketan Pandey**, Co-founder and CEO, who leads vision, product and technology.
-- **Piyush Chawla**, Co-founder and COO, who leads operations and centre partnerships.
 - **Ishan Mahendra**, Co-founder and CGO, who leads parent acquisition, channels and go to market.
 - **Anand Singh**, Co-founder and CMO, who leads brand, content and the parent community.
 

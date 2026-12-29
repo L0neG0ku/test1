@@ -2,25 +2,17 @@ import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 import useReveal from "../hooks/useReveal";
 import { ArrowRight } from "../components/icons";
-import piyush from "../assets/piyush.webp";
 import ishan from "../assets/ishan.webp";
 import ketan from "../assets/ketan.jpg";
 import anand from "../assets/anand.jpg";
 
-/* Backgrounds from the October 2026 pitch deck; roles as of December 2026
-   (Ketan CEO, Piyush COO). */
+/* Backgrounds from the October 2026 pitch deck; roles as of December 2026. */
 const TEAM = [
   {
     name: "Ketan Pandey",
     role: "Co-founder & CEO",
     img: ketan,
     body: "Leads vision, product and child-safety tech. Built Kribble's ecosystem.",
-  },
-  {
-    name: "Piyush Chawla",
-    role: "Co-founder & COO",
-    img: piyush,
-    body: "Leads operations and centre partnerships. Grew a family hospitality business tenfold.",
   },
   {
     name: "Ishan Mahendra",
